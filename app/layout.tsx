@@ -6,11 +6,15 @@ import Navbar from "@/components/ui/Navbar";
 import Footer from "@/components/ui/Footer";
 
 
-const mont = Montserrat({ subsets: ['latin'] });
-const int = Instrument_Sans({ subsets: ['latin'] });
-const inter = Inter({ subsets: ['latin'] });
-const playfair = Playfair_Display({ subsets: ['latin'] });
-const eb = EB_Garamond({ subsets: ['latin'] });
+
+const int = Instrument_Sans({
+  variable: "--font-Int",
+  subsets: ['latin'] });
+
+const playfair = Playfair_Display({ 
+  variable:"--font-Play",
+  subsets: ['latin'] });
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,7 +39,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${int.variable} ${playfair.variable} ${geistMono.variable} antialiased`}
       >
         <Navbar/>
         {children}

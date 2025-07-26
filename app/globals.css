@@ -1,15 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond&display=swap');
+
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-EB: "EB Garamond", serif;
+
   --font-Play: "Playfair Display", serif;
-  --font-Inter: "Inter", sans-serif;
-  --font-Mont: "Montserrat", sans-serif;
+
   --font-Int: "Instrument Sans", sans-serif;
 }
 
