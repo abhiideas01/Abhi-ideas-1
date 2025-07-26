@@ -5,8 +5,22 @@ import Link from "next/link";
 import Image from "next/image";
 import projects from "@/app/lib/projects.json";
 
-// Individual Card Component
-function Homecard({ project }) {
+interface Project {
+  id: string;
+  thumbnail: string;
+  title: string;
+  text?: string;
+  type: string;
+  location: string;
+  description: string;
+  images: string[];
+}
+
+interface HomecardProps {
+  project: Project;
+}
+
+function Homecard({ project }: HomecardProps) {
   return (
     <div className="py-4 md:py-0">
       <Link href={`/portfolio/${project.id}`}>
@@ -40,9 +54,10 @@ function HomeProjectCard() {
 
       <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 my-10 overflow-hidden">
         {projects.slice(0, 5).map((project, index) => (
-          <div key={project.id} className={index > 2 ? "hidden md:block" : ""}>
-            <Homecard project={project} />
+          <div key={String(project.id)} className={index > 2 ? 'hidden md:block' : ''}>
+            <Homecard project={{ ...project, id: String(project.id) }} />
           </div>
+
         ))}
       </section>
 

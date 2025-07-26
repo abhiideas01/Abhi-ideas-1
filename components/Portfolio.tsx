@@ -1,5 +1,8 @@
+'use client';
+import React from "react";
 import projects from "../app/lib/projects.json";
 import PortfolioCard from "@/components/ui/PortfolioCard";
+
 
 const Portfolio = () => {
   return (
@@ -11,8 +14,8 @@ const Portfolio = () => {
         role="list"
         className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10"
       >
-        {projects.map((project) => (
-          <PortfolioCard key={project.id} project={project} />
+         {projects.map((project) => (
+        <PortfolioCard key={project.id.toString()} project={{ ...project, id: project.id.toString() }}  />
         ))}
       </div>
     </section>
