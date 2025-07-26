@@ -1,12 +1,13 @@
 'use client';
 
+import { useParams } from 'next/navigation';
 import projects from "@/app/lib/projects.json";
 import Link from 'next/link';
 import { FaArrowLeftLong } from "react-icons/fa6";
 import Image from "next/image";
 
 interface Project {
-  id: string;
+  id: number;
   thumbnail: string;
   title: string;
   text?: string;
@@ -16,8 +17,10 @@ interface Project {
   images: string[];
 }
 
-export default function ProjectDetail({ params }: { params: { id: string } }) {
-  const { id } = params;
+export default function ProjectDetail() {
+  const params = useParams();
+  const id = params?.id as string;
+
   const project: Project | undefined = projects.find((p) => p.id.toString() === id);
 
   if (!project) {
@@ -85,35 +88,48 @@ export default function ProjectDetail({ params }: { params: { id: string } }) {
         <div className="space-y-16">
           {/* Images 1 & 2 side by side */}
           <div className="flex flex-col lg:flex-row gap-6">
-            <div className="relative w-full lg:w-1/2 h-[500px] rounded-lg overflow-hidden shadow-lg">
-              <Image src={project.images[0]} alt="Project image 1" fill className="object-cover transition-transform duration-300 hover:scale-105" />
-            </div>
-            <div className="relative w-full lg:w-1/2 h-[500px] rounded-lg overflow-hidden shadow-lg">
-              <Image src={project.images[1]} alt="Project image 2" fill className="object-cover transition-transform duration-300 hover:scale-105" />
-            </div>
+            <ImageBlock src={project.images[0]} alt="Project image 1" />
+            <ImageBlock src={project.images[1]} alt="Project image 2" />
           </div>
 
           {/* Image 3 full width */}
-          <div className="relative w-full h-[500px] rounded-lg overflow-hidden shadow-lg">
-            <Image src={project.images[2]} alt="Project image 3" fill className="object-cover transition-transform duration-300 hover:scale-105" />
-          </div>
+          <ImageBlock src={project.images[2]} alt="Project image 3" full />
 
           {/* Images 4 & 5 side by side */}
           <div className="flex flex-col lg:flex-row gap-6">
-            <div className="relative w-full lg:w-1/2 h-[500px] rounded-lg overflow-hidden shadow-lg">
-              <Image src={project.images[3]} alt="Project image 4" fill className="object-cover transition-transform duration-300 hover:scale-105" />
-            </div>
-            <div className="relative w-full lg:w-1/2 h-[500px] rounded-lg overflow-hidden shadow-lg">
-              <Image src={project.images[4]} alt="Project image 5" fill className="object-cover transition-transform duration-300 hover:scale-105" />
-            </div>
+            <ImageBlock src={project.images[3]} alt="Project image 4" />
+            <ImageBlock src={project.images[4]} alt="Project image 5" />
           </div>
 
           {/* Image 6 full width */}
-          <div className="relative w-full h-[500px] rounded-lg overflow-hidden shadow-lg">
-            <Image src={project.images[5]} alt="Project image 6" fill className="object-cover transition-transform duration-300 hover:scale-105" />
-          </div>
+          <ImageBlock src={project.images[5]} alt="Project image 6" full />
         </div>
       </div>
     </section>
+  );
+}
+
+function ImageBlock({
+  src,
+  alt,
+  full = false,
+}: {
+  src: string;
+  alt: string;
+  full?: boolean;
+}) {
+  return (
+    <div
+      className={`relative ${
+        full ? "w-full" : "w-full lg:w-1/2"
+      } h-[500px] rounded-lg overflow-hidden shadow-lg`}
+    >
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        className="object-cover transition-transform duration-300 hover:scale-105"
+      />
+    </div>
   );
 }
