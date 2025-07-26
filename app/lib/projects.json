@@ -1,0 +1,121 @@
+[
+  {
+    "id": 1,
+    "thumbnail": "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-4_1_rcx3yg.jpg",
+    "title": "Modern Living Room Design",
+    "text": "Modern Living Room Design",
+    "images": [
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967460/R-5_zawcml.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967249/R-20_1_nzfw57.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-12_1_ndztyf.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965381/R-7_1_gtiycy.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965386/R-6_1_ov33ju.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg"
+    ],
+    "type": "Residential - Living Room",
+    "location": "Mumbai, Maharashtra",
+    "description": "A contemporary living space featuring clean lines, neutral colors, and innovative storage solutions. This design maximizes natural light while creating a warm, inviting atmosphere for family gatherings."
+  },
+  {
+    "id": 2,
+    "thumbnail": "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967460/R-5_zawcml.jpg",
+    "title": "Executive Office Suite",
+    "text": "Executive Office Suite",
+    "type": "Commercial - Corporate",
+    "location": "Gurgaon, Haryana",
+    "description": "A sophisticated executive office design that balances professionalism with comfort. Features premium materials, ergonomic furniture, and smart technology integration for enhanced productivity.",
+    "images": [
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-4_1_rcx3yg.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967249/R-20_1_nzfw57.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-12_1_ndztyf.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965381/R-7_1_gtiycy.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965386/R-6_1_ov33ju.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "thumbnail": "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967249/R-20_1_nzfw57.jpg",
+    "title": "Boutique Hotel Lobby",
+    "text": "Boutique Hotel Lobby",
+    "type": "Hospitality - Hotel",
+    "location": "Jaipur, Rajasthan",
+    "description": "An opulent hotel lobby design inspired by traditional Rajasthani architecture, blending heritage elements with contemporary luxury. Features handcrafted furniture, local artwork, and ambient lighting.",
+    "images": [
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-4_1_rcx3yg.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967460/R-5_zawcml.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-12_1_ndztyf.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965381/R-7_1_gtiycy.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965386/R-6_1_ov33ju.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "thumbnail": "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-12_1_ndztyf.jpg",
+    "title": "Modern Kitchen Design",
+    "text": "Modern Kitchen Design",
+    "type": "Residential - Kitchen",
+    "location": "Bangalore, Karnataka",
+    "description": "A sleek, functional kitchen design optimized for modern cooking needs. Features high-end appliances, ample storage, and a central island that serves as both workspace and social hub.",
+    "images": [
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-4_1_rcx3yg.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967460/R-5_zawcml.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967249/R-20_1_nzfw57.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965381/R-7_1_gtiycy.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965386/R-6_1_ov33ju.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "thumbnail": "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965381/R-7_1_gtiycy.jpg",
+    "title": "Spa & Wellness Center",
+    "text": "Spa & Wellness Center",
+    "type": "Commercial - Wellness",
+    "location": "Kochi, Kerala",
+    "description": "A tranquil spa interior inspired by Kerala's natural beauty. Incorporates sustainable materials, water features, and earth tones to create a serene environment for relaxation and rejuvenation.",
+    "images": [
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-4_1_rcx3yg.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967460/R-5_zawcml.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967249/R-20_1_nzfw57.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-12_1_ndztyf.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965386/R-6_1_ov33ju.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "thumbnail": "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965386/R-6_1_ov33ju.jpg",
+    "title": "Fine Dining Restaurant",
+    "text": "Fine Dining Restaurant",
+    "type": "Commercial - Restaurant",
+    "location": "Chennai, Tamil Nadu",
+    "description": "An elegant fine dining establishment with sophisticated ambiance. Features custom lighting, luxurious seating arrangements, and cultural elements that reflect South Indian heritage while maintaining international appeal.",
+    "images": [
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-4_1_rcx3yg.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967460/R-5_zawcml.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967249/R-20_1_nzfw57.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-12_1_ndztyf.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965381/R-7_1_gtiycy.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "thumbnail": "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg",
+    "title": "Luxury Master Bedroom",
+    "text": "Luxury Master Bedroom",
+    "type": "Residential - Bedroom",
+    "location": "Pune, Maharashtra",
+    "description": "A sophisticated master bedroom sanctuary designed for ultimate comfort and style. Features a neutral palette, premium textiles, custom furniture, and integrated technology for a truly luxurious experience.",
+    "images": [
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-4_1_rcx3yg.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967460/R-5_zawcml.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967249/R-20_1_nzfw57.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-12_1_ndztyf.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965381/R-7_1_gtiycy.jpg",
+      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965386/R-6_1_ov33ju.jpg"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+'use client';
+import Image from 'next/image';
+import React from 'react';
+import Link from 'next/link';
+import { FaArrowRight } from "react-icons/fa6";
+
+function Hero() {
+  return (
+    <main>
+      {/* Hero Section with Background Image */}
+      <header className="relative w-full h-screen text-[#EAEAEA]">
+        <Image
+          src="https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967460/R-5_zawcml.jpg"
+          alt="Modern architectural building with sleek design"
+          fill
+          priority
+          className="absolute inset-0 object-cover brightness-60"
+        />
+        {/* Overlay Content */}
+        <div className="relative z-10 flex flex-col items-center justify-center h-full px-4 text-center font-Play">
+          <h1 className="text-2xl md:text-6xl leading-relaxed uppercase">
+            Elevate Your Space
+          </h1>
+          <p className="text-sm sm:text-lg md:text-2xl max-w-[90%] sm:max-w-[80%] md:max-w-[50%] my-4 sm:my-6">
+            India’s leading name in architecture and interior design blending clean aesthetics with sharp functionality.
+          </p>
+          <Link
+            aria-label="Schedule a 30-minute meeting "
+            href="/contact"
+            className="mt-10 px-10 py-3 sm:px-10 border-2 font-Int font-semibold border-[#EAEAEA] backdrop-blur-2xl hover:bg-[#1C1C1C] hover:border-[#1C1C1C] transition duration-300"
+          >
+            Schedule a Meeting
+          </Link>
+        </div>
+      </header>
+      
+      {/* About Section */}
+      <section className="relative w-auto px-4 py-10 md:py-16 md:px-10 lg:px-34 text-[#1C1C1C] flex flex-col md:flex-row justify-center items-center gap-10 md:gap-30">
+        {/* Left Content */}
+        <div className="w-full md:w-[60%] py-10 md:py-20 rounded-xl">
+          <div className="w-full">
+            <header className="mb-4 leading-snug font-Play">
+              <h2 className="text-2xl sm:text-4xl font-semibold uppercase pb-5">
+                Best Architects <br /> & Interior Designers
+              </h2>
+              <h3 className="italic text-xl pb-5">
+                Where real designs meet real people.
+              </h3>
+            </header>
+            <p className="text-base sm:text-lg leading-relaxed font-Int text-justify text-[#333333] mb-10">
+              Based in Nagpur, India, we are a leading architectural firm where your most ambitious ideas are meticulously
+              transformed into tangible, awe-inspiring spaces. We bridge the gap between imagination and reality by blending
+              innovative design with precise execution.
+            </p>
+            <Link
+              href="/about"
+              aria-label="Learn more about Abhi Ideas"
+              className="group text-md py-2 w-max flex items-center px-6 uppercase font-Int text-[#EAEAEA] bg-[#1C1C1C] cursor-pointer"
+            >
+              <span>More About Us</span>
+              <FaArrowRight className="w-6 ml-4 text-[#EAEAEA] transform transition-transform duration-300 group-hover:translate-x-2" />
+            </Link>
+          </div>
+        </div>
+
+        {/* Right Image */}
+        <div className="relative w-full md:w-[40%] flex justify-center">
+          <div className="relative w-full aspect-[4/5] max-w-md border-4 border-[#1c1c1c]">
+            <Image
+              src="/ai.png"
+              alt="Beautifully designed interior living room"
+              fill
+              className="object-cover "
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+export default Hero;
