@@ -14,7 +14,7 @@ const PortfolioPage = () => {
       </section>
 
       {/* Call To Action */}
-      <section className="flex flex-col items-center text-center py-16 px-4 sm:px-6 lg:px-12 bg-[#EAE7DC]">
+      <section className="flex flex-col items-center text-center py-16 px-4 sm:px-6 lg:px-12 bg-[#eadcdc66]">
         <h2 className="text-2xl sm:text-3xl md:text-4xl text-[#333333] font-Play italic mb-8">
           Let&apos;s Design Together
         </h2>

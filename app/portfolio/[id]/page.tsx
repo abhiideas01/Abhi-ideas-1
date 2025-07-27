@@ -67,7 +67,7 @@ export default function ProjectDetail() {
         </h1>
 
         {/* Project Details */}
-        <div className="bg-[#EAE7DC] p-8 rounded-xl shadow-xl font-Int ">
+        <div className="bg-[#eadcdc66] p-8 rounded-xl shadow-xl font-Int ">
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <div>
               <h4 className="text-md font-semibold  uppercase mb-1">Type</h4>

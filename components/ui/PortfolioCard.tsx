@@ -20,7 +20,7 @@ interface PortfolioCardProps {
 export default function PortfolioCard({ project }: PortfolioCardProps) {
   return (
     <article
-      className="max-w-md bg-[#EAE7DC] rounded-2xl shadow-xl overflow-hidden group cursor-pointer "
+      className="max-w-md bg-[#eadcdc66] rounded-2xl shadow-xl overflow-hidden group cursor-pointer "
       aria-labelledby={`project-title-${project.id}`}
     >
       {/* Image Section */}
