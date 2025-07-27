@@ -7,7 +7,7 @@ const About = () => {
   return (
     <main className="leading-relaxed text-[#1C1C1C]">
       {/* Hero */}
-      <TopSection title="About Us" />
+      <TopSection title="About" />
 
       {/* Founder Section */}
       <section className="flex flex-col lg:flex-row items-center justify-center gap-10 px-4 sm:px-8 md:px-16 lg:px-24 py-16">

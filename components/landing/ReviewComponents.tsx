@@ -28,11 +28,11 @@ const reviews = [
 function ReviewComponent() {
   return (
     <section
-      className="py-16 px-4 sm:px-8 md:px-16 lg:px-36 bg-black/80  
-      bg-[url(/ai5.png)] bg-cover bg-center bg-blend-multiply text-[#1c1c1c]"
+      className="py-16 px-4 sm:px-8 md:px-16 lg:px-36 bg-black/20  
+      bg-[url(/unsplash.jpg)] bg-cover bg-center bg-blend-multiply text-[#1c1c1c]"
       aria-labelledby="client-reviews-heading"
     >
-      <div className="max-w-5xl mx-auto text-center mb-12 text-white">
+      <div className="max-w-5xl mx-auto text-center mb-12 text-[#1c1c1c]">
         <h2
           id="client-reviews-heading"
           className="text-2xl sm:text-3xl md:text-4xl font-Play"

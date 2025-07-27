@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import projects from "@/app/lib/projects.json";
+import PortfolioCard from "../ui/PortfolioCard";
 
 interface Project {
   id: string;
@@ -54,8 +55,13 @@ function HomeProjectCard() {
 
       <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 my-10 overflow-hidden">
         {projects.slice(0, 5).map((project, index) => (
-          <div key={String(project.id)} className={index > 2 ? 'hidden md:block' : ''}>
-            <Homecard project={{ ...project, id: String(project.id) }} />
+          <div key={String(project.id)}>
+            <div className="block md:hidden px-4 text-left my-4">
+                <PortfolioCard  project={{ ...project, id: String(project.id) }}/>
+            </div>
+            <div className={`${index > 2 ? 'hidden md:block' : 'hidden md:block'}`}>
+              <Homecard project={{ ...project, id: String(project.id) }} />
+            </div>
           </div>
 
         ))}

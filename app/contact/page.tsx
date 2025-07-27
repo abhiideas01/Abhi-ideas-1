@@ -7,7 +7,7 @@ function Contact() {
     <section className="w-full">
       <TopSection title="Contact" />
 
-      <div className="w-full min-h-fit py-12 px-4 sm:px-8 flex flex-col items-center">
+      <div className="w-full min-h-fit py-16 px-4 sm:px-8 flex flex-col items-center">
         {/* Contact Info */}
         <div className="mb-12 text-center space-y-2 font-Int text-base text-[#1C1C1C]">
           <h1 className="text-3xl md:text-4xl font-Play font-medium uppercase mb-2">

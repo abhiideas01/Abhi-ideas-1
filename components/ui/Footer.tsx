@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#1C1C1C] font-Play text-white py-8 flex flex-col items-center text-center tracking-wider space-y-8">
+    <footer className="bg-[#1C1C1C] font-Int text-white py-8 flex flex-col items-center text-center tracking-wider space-y-6">
       <Image src="/logolatest.png" width={200} height={200} alt="Abhi Ideas Logo" priority />
 
       <p className="italic opacity-90 max-w-xl text-sm sm:text-base">
@@ -11,15 +11,13 @@ const Footer = () => {
 
       <address className="not-italic leading-8 text-base sm:text-lg md:text-xl opacity-95">
         2nd Floor, Ghole Bhawan,<br />
-        Medical Chowk, Rambagh Layout,<br />
-        Untkhana, Nagpur, Maharashtra 440003
+        Medical Chowk, Nagpur, <br /> Maharashtra 440003
       </address>
 
       <div className="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-10 tracking-wide opacity-95 font-Int text-sm sm:text-base">
         <a href="tel:+918767160087" className="hover:text-white transition">
           +91 87671 60087
         </a>
-        <span className="hidden sm:inline">|</span>
         <a href="mailto:abhiideas2024@gmail.com" className="hover:text-white transition">
           abhiideas2024@gmail.com
         </a>

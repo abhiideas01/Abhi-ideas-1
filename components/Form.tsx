@@ -54,12 +54,12 @@ function Form() {
 
   return (
     <form
-      className="mt-10 space-y-10 font-Int text-sm text-black w-full"
+      className="mt-10  space-y-5 md:space-y-10 font-Int text-sm text-black w-full"
       onSubmit={handleSubmit}
       aria-label="Contact Form"
     >
       {/* Name Fields */}
-      <div className="flex flex-col sm:flex-row gap-6">
+      <div className="flex flex-col sm:flex-row gap-5">
         <input
           type="text"
           name="firstName"
