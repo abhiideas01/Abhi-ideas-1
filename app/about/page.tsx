@@ -23,7 +23,7 @@ const About = () => {
         </div>
 
         {/* Text */}
-        <div className="w-full lg:w-[60%] bg-[#eadcdc66] p-6 md:p-10 shadow-lg hover:shadow-xl rounded-2xl transition duration-300">
+        <div className="w-full lg:w-[60%] bg-[#EAE7DC] p-6 md:p-10 shadow-lg hover:shadow-xl rounded-2xl transition duration-300">
           <h2 className="text-2xl sm:text-4xl font-bold font-Play uppercase mb-2">Meet Abhijit</h2>
           <p className="uppercase text-sm text-gray-600 font-Int mb-6">Founder & Lead Designer</p>
           <div className="space-y-6 text-base md:text-lg text-justify font-Int text-gray-800">

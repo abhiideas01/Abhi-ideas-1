@@ -25,7 +25,7 @@ const features = [
 const Feature = () => {
   return (
     <section
-      className="text-center py-20 px-4 sm:px-6 md:px-10 my-6 bg-[#eadcdc66] mx-4 sm:mx-6 md:mx-10 rounded-xl shadow-xl"
+      className="text-center py-20 px-4 sm:px-6 md:px-10 my-6 bg-[#EAE7DC] mx-4 sm:mx-6 md:mx-10 rounded-xl shadow-xl"
       aria-labelledby="features-title"
     >
       {/* Section Heading */}

@@ -48,7 +48,7 @@ function ReviewComponent() {
         {reviews.map((review, index) => (
           <article
             key={index}
-            className="p-8 rounded-lg bg-[#eadcdc66] shadow-2xl"
+            className="p-8 rounded-lg bg-[#EAE7DC] shadow-2xl"
             aria-label={`Client review by ${review.name}`}
           >
             <p className="text-sm sm:text-base leading-relaxed">

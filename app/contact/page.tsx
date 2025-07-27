@@ -25,7 +25,7 @@ function Contact() {
         </div>
 
         {/* Form + Schedule Section */}
-        <div className="flex flex-col lg:flex-row w-full max-w-7xl bg-[#eadcdc66] p-6 sm:p-8 md:p-10 gap-8 rounded-md">
+        <div className="flex flex-col lg:flex-row w-full max-w-7xl bg-[#EAE7DC] p-6 sm:p-8 md:p-10 gap-8 rounded-md">
           {/* Form Section */}
           <div className="w-full lg:w-1/2">
             <div className="p-4 sm:p-6 border border-[#1C1C1C] h-full rounded">
