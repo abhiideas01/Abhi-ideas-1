@@ -25,14 +25,14 @@ const About = () => {
         {/* Text */}
         <div className="w-full lg:w-[60%] bg-[#EAE7DC] p-6 md:p-10 shadow-lg hover:shadow-xl rounded-2xl transition duration-300">
           <h2 className="text-2xl sm:text-4xl font-bold font-Play uppercase mb-2">Meet Abhijit</h2>
-          <p className="uppercase text-sm text-gray-600 font-Inter mb-6">Founder & Lead Designer</p>
-          <div className="space-y-6 text-base md:text-lg text-justify font-Inter text-gray-800">
+          <p className="uppercase text-sm text-gray-600 font-Int mb-6">Founder & Lead Designer</p>
+          <div className="space-y-6 text-base md:text-lg text-justify font-Int text-gray-800">
             <p>
-              <strong className="uppercase text-[#1C1C1C] font-Play">What inspires me?</strong><br />
+              <strong className="tracking-wide text-xl text-[#1C1C1C] ">What inspires me?</strong><br />
               Bringing imagination to life. I’m inspired by turning dreams into built realities — crafting spaces that move people and evoke emotion.
             </p>
             <p>
-              <strong className="uppercase text-[#1C1C1C] font-Play">My design mantra?</strong><br />
+              <strong className="tracking-wide text-xl text-[#1C1C1C] ">My design mantra?</strong><br />
               Design with purpose, build with precision, and finish with soul. Every element reflects timeless elegance and client vision.
             </p>
           </div>
@@ -49,7 +49,7 @@ const About = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto text-left">
+        <div className="grid grid-cols-1 md:grid-cols-3 font-Int gap-8 max-w-6xl mx-auto text-left">
           {[
             {
               title: "Architectural Design",
@@ -76,24 +76,7 @@ const About = () => {
           ))}
         </div>
       </section>
-
-      {/* Closing Visuals */}
-      <section className="py-20 px-4 sm:px-8 md:px-16 lg:px-24 grid grid-cols-1 lg:grid-cols-2 gap-10">
-        {[
-          {
-            src: "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965381/R-7_1_gtiycy.jpg",
-            alt: "Interior Design"
-          },
-          {
-            src: "/R-16.jpg",
-            alt: "Home Interior"
-          }
-        ].map((img, i) => (
-          <div key={i} className="relative w-full aspect-[4/5] rounded-md overflow-hidden shadow-lg">
-            <Image src={img.src} alt={img.alt} fill className="object-cover" />
-          </div>
-        ))}
-      </section>
+      
     </main>
   );
 };
