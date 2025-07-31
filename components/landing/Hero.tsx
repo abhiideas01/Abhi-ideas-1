@@ -3,8 +3,19 @@ import Image from 'next/image';
 import React from 'react';
 import Link from 'next/link';
 import { FaArrowRight } from "react-icons/fa6";
+import { RxDoubleArrowDown } from "react-icons/rx";
 
 function Hero() {
+  
+  const handleScroll = () => {
+  const target = document.getElementById('about')
+  if (!target) return
+  if (window.innerWidth > 800 ) {
+    target.scrollIntoView({ behavior: "smooth", block: "end" })
+  } else {
+    target.scrollIntoView({ behavior: "smooth" })
+  }
+}
   return (
     <main>
       {/* Hero Section with Background Image */}
@@ -31,11 +42,18 @@ function Hero() {
           >
             Schedule a Meeting
           </Link>
+          <button
+              onClick={handleScroll}
+              className=" h-8 lg:h-10 absolute bottom-10 animate-bounce"
+            >
+              <RxDoubleArrowDown className="w-full h-full" />
+            </button>
+          
         </div>
       </header>
       
       {/* About Section */}
-      <section className="relative w-auto px-4 py-10 md:py-16 md:px-10 lg:px-34 text-[#1C1C1C] flex flex-col md:flex-row justify-center items-center gap-10 md:gap-30">
+      <section id='about' className="relative w-auto px-4 py-10 md:py-16 md:px-10 lg:px-34 text-[#1C1C1C] flex flex-col md:flex-row justify-center items-center gap-10 md:gap-30">
         {/* Left Content */}
         <div className="w-full md:w-[60%] py-10 md:py-20 rounded-xl">
           <div className="w-full">
