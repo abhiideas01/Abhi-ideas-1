@@ -41,6 +41,8 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${int.variable} ${playfair.variable} ${geistMono.variable} antialiased`}
       >
+      {/* Sidhesh */}
+      
         <Navbar/>
         {children}
         <Footer/>
