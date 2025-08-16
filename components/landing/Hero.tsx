@@ -44,7 +44,7 @@ function Hero() {
           </Link>
           <button
               onClick={handleScroll}
-              className=" h-8 lg:h-10 absolute bottom-10 animate-bounce"
+              className=" h-8 lg:h-10 absolute bottom-32 md:bottom-8 animate-bounce"
             >
               <RxDoubleArrowDown className="w-full h-full" />
             </button>
@@ -58,11 +58,11 @@ function Hero() {
         <div className="w-full md:w-[60%] py-10 md:py-20 rounded-xl">
           <div className="w-full">
             <header className="mb-4 leading-snug font-Play text-center sm:text-left">
-              <h2 className="text-2xl sm:text-4xl font-semibold uppercase pb-5">
+              <h2 className="text-2xl sm:text-4xl font-semibold uppercase pb-2 tracking-wide">
                 Best Architects <br /> & Interior Designers
               </h2>
-              <h3 className="italic text-xl pb-5">
-                Where real designs meet real people.
+              <h3 className="italic text-xl pb-5 tracking-wide">
+                Where Imagination meets Reality.
               </h3>
             </header>
             <div className="relative w-full mb-4 md:hidden aspect-[4/5] max-w-md border-4 border-[#1c1c1c]">

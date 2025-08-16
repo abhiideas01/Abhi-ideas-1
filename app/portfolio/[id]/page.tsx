@@ -62,13 +62,13 @@ export default function ProjectDetail() {
         </div>
 
         {/* Project Title */}
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-Play text-[#1c1c1c]">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-Play tracking-wide text-[#1c1c1c]">
           {project.title || project.text}
         </h1>
 
         {/* Project Details */}
         <div className="bg-[#EAE7DC] p-8 rounded-xl shadow-xl font-Int ">
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             <div>
               <h4 className="text-md font-semibold  uppercase mb-1">Type</h4>
               <p className="text-base text-gray-800">{project.type}</p>
@@ -78,8 +78,8 @@ export default function ProjectDetail() {
               <p className="text-base text-gray-800">{project.location}</p>
             </div>
             <div>
-              <h4 className="text-md font-semibold  uppercase mb-1">Description</h4>
-              <p className="text-base text-gray-800">{project.description}</p>
+              <h4 className="text-md font-semibold uppercase mb-1">Description</h4>
+              <p className="text-base text-gray-800 text-justify  ">{project.description}</p>
             </div>
           </div>
         </div>

@@ -10,14 +10,14 @@ function Contact() {
       <div className="w-full min-h-fit py-16 px-4 sm:px-8 flex flex-col items-center">
         {/* Contact Info */}
         <div className="mb-12 text-center space-y-2 font-Int text-base text-[#1C1C1C]">
-          <h1 className="text-3xl md:text-4xl font-Play font-medium uppercase mb-2">
+          <h1 className="text-3xl md:text-4xl font-Play font-medium uppercase mb-2 tracking-wide">
             Project Enquiries
           </h1>
           <p>
-            <strong>Call:</strong> +91 87671 60087
+            <strong>Call:</strong> +91 91751 35915
           </p>
           <p>
-            <strong>Email:</strong> abhiideas2024@gmail.com
+            <strong>Email:</strong> design@abhiideas.com
           </p>
           <p>
             <strong>Location:</strong> 2nd Floor, Ghole Bhawan, Medical Chowk, Nagpur, Maharashtra 440003
@@ -35,7 +35,7 @@ function Contact() {
 
           {/* Schedule Meeting Section */}
           <div className="w-full lg:w-1/2 flex flex-col justify-center items-start p-4 sm:p-6 md:p-10">
-            <h2 className="text-2xl md:text-3xl font-Play font-medium mb-4">
+            <h2 className="text-2xl md:text-3xl font-Play font-medium mb-4 tracking-wide">
               Schedule a Meeting
             </h2>
             <p className="font-Int text-base text-justify mb-6 text-[#1C1C1C]">
@@ -46,7 +46,7 @@ function Contact() {
               target="_blank"
               rel="noopener noreferrer"
               href="https://calendly.com/abhiideas-co/30min"
-              className="border border-[#1C1C1C] px-6 py-3 font-Int font-medium hover:bg-[#1C1C1C] hover:text-white transition-all duration-300 rounded"
+              className="border border-[#1C1C1C] tracking-wide px-6 py-3 font-Int font-medium hover:bg-[#1C1C1C] hover:text-white transition-all duration-300 rounded-full"
             >
               Schedule a Meeting
             </a>

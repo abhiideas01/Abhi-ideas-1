@@ -24,10 +24,10 @@ const Footer = () => {
         <div className="space-y-4 md:text-center text-sm opacity-90">
           <p className="uppercase flex justify-center items-center text-base h-10">For general enquiries:</p>
           <a href="tel:+918767160087" className="block hover:text-[#C2A356] transition">
-            +91 87671 60087
+            +91 91751 35915
           </a>
           <a href="mailto:abhiideas2024@gmail.com" className="block hover:text-[#C2A356] transition">
-            abhiideas2024@gmail.com
+            design@abhiideas.com
           </a>
         </div>
 

@@ -23,7 +23,7 @@ function TopSection({ title }: TopSec) {
 
       {/* Text Content */}
       <div className="relative z-10 flex flex-col items-center justify-center h-full px-4 text-center font-Play">
-        <h1 className="text-4xl md:text-6xl lg:text-7xl leading-snug md:leading-relaxed uppercase ">
+        <h1 className="text-4xl md:text-6xl lg:text-7xl leading-snug md:leading-relaxed uppercase tracking-wide ">
           {title}
         </h1>
         <div className="w-26 h-[2px] bg-[#C2A356] mt-3 " />

@@ -46,21 +46,21 @@ export default function Navbar() {
       role="navigation"
       aria-label="Main Navigation"
     >
-      <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      <div className=" flex items-center justify-between mx-5 md:mx-10 lg:mx-20 py-4">
         {/* Logo */}
         <Link href="/" aria-label="Homepage">
           <Image
-            src="/logolatest.png"
+            src="/newestlogo.png"
             width={100}
             height={100}
             alt="Abhi Ideas Logo"
-            className="w-40 md:w-52"
+            className="w-52 lg:w-64"
             priority
           />
         </Link>
 
         {/* Desktop Nav */}
-        <ul className="hidden md:flex space-x-18 tracking-wider text-md">
+        <ul className="hidden sm:flex space-x-10 lg:space-x-18 tracking-wider text-sm lg:text-lg">
           {navLinks.map(({ label, href }) => (
             <li key={label} className="relative group">
               <Link href={href} className="px-1">

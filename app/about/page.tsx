@@ -2,7 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import TopSection from "@/components/ui/TopSection";
-
+import Services from "@/components/Services";
 const About = () => {
   return (
     <main className="leading-relaxed text-[#1C1C1C]">
@@ -38,6 +38,7 @@ const About = () => {
           </div>
         </div>
       </section>
+      <Services/>
       
     </main>
   );
