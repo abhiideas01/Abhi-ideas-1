@@ -5,8 +5,6 @@ import { Playfair_Display, Instrument_Sans} from 'next/font/google';
 import Navbar from "@/components/ui/Navbar";
 import Footer from "@/components/ui/Footer";
 
-
-
 const int = Instrument_Sans({
   variable: "--font-Int",
   subsets: ['latin'] });
@@ -41,7 +39,6 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${int.variable} ${playfair.variable} ${geistMono.variable} antialiased`}
       >
-      {/* Sidhesh */}
       
         <Navbar/>
         {children}
