@@ -4,21 +4,21 @@ import { Brush, Code, Rocket } from "lucide-react";
 
 const services = [
   {
-    title: "Design & Branding",
+    title: "Architectural Design",
     description:
-      "We create visuals that spark emotion, from memorable logos to cohesive brand systems.",
+      "From initial concept to detailed blueprints, we craft unique and functional designs that reflect your vision and enhance the surrounding environment.",
     icon: Brush,
   },
   {
-    title: "Development",
+    title: "Building Construction & Management",
     description:
-      "Scalable websites and apps built with modern tech that grows alongside your business.",
+      "We oversee robust construction processes, ensuring structural integrity, quality craftsmanship, and timely delivery.",
     icon: Code,
   },
   {
-    title: "Marketing & Ads",
+    title: "Turnkey Interior Solutions",
     description:
-      "Result-driven campaigns on Meta, Google, and beyond to fuel measurable growth.",
+      "Providing interior fit-outs with every detail carefully planned and installed, focusing on aesthetics, functionality, and finer touches that make a space remarkable.",
     icon: Rocket,
   },
 ];

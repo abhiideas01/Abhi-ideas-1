@@ -18,7 +18,7 @@ const navLinks: NavLink[] = [
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const [background, setBackground] = useState("");
+  // const [background, setBackground] = useState("");
 
   const toggleMenu = useCallback(() => {
     setIsOpen((prev) => !prev);
@@ -30,19 +30,19 @@ export default function Navbar() {
     document.body.style.overflow = "auto";
   }, []);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setBackground(window.scrollY > 50 ? "bg-[#1C1C1C]" : "");
-    };
+  // useEffect(() => {
+  //   const handleScroll = () => {
+  //     setBackground(window.scrollY > 50 ? "bg-[#1C1C1C]" : "");
+  //   };
 
-    handleScroll(); // run once on mount
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  //   handleScroll(); // run once on mount
+  //   window.addEventListener("scroll", handleScroll);
+  //   return () => window.removeEventListener("scroll", handleScroll);
+  // }, []);
 
   return (
     <nav
-      className={`fixed top-0 left-0 w-full z-30 uppercase font-Int text-white transition-colors duration-500 ease-in-out ${background}`}
+      className={`fixed top-0 left-0 w-full z-30 uppercase font-Int text-white transition-colors duration-500 ease-in-out bg-[#1C1C1C] `}
       role="navigation"
       aria-label="Main Navigation"
     >
@@ -54,7 +54,7 @@ export default function Navbar() {
             width={100}
             height={100}
             alt="Abhi Ideas Logo"
-            className="w-52 lg:w-64"
+            className="w-52 lg:w-60"
             priority
           />
         </Link>

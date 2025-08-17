@@ -25,36 +25,48 @@ const reviews = [
   },
 ];
 
-function ReviewComponent() {
+export default function ReviewComponent() {
   return (
     <section
-      className="py-16 px-4 sm:px-8 md:px-16 lg:px-36 bg-black/60  
-      bg-[url(/unsplash.jpg)] bg-cover bg-center bg-blend-multiply text-[#1c1c1c]"
+      className="relative py-20 px-6 sm:px-12 md:px-20 lg:px-32 
+                 bg-white overflow-hidden"
       aria-labelledby="client-reviews-heading"
     >
-      <div className="max-w-5xl mx-auto text-center mb-12 text-[#EAE7DC]  tracking-wide ">
+      {/* Soft Glow Blobs */}
+      <div className="absolute -top-32 -left-32 w-[450px] h-[450px] rounded-full blur-[100px] 
+                      bg-[#EAE7DC]/60 shadow-[0_0_60px_30px_rgba(194,163,86,0.15)]" />
+      <div className="absolute -bottom-40 -right-32 w-[400px] h-[400px] rounded-full blur-[100px] 
+                      bg-[#EAE7DC]/80 shadow-[0_0_60px_30px_rgba(194,163,86,0.15)]" />
+
+      {/* Heading */}
+      <div className="relative z-10 max-w-5xl mx-auto text-center mb-16">
         <h2
           id="client-reviews-heading"
-          className="text-2xl sm:text-3xl md:text-4xl font-Play font-semibold"
+          className="text-3xl sm:text-4xl font-Play font-semibold text-zinc-900"
         >
           What Our Clients Say
         </h2>
-        <p className="text-sm sm:text-base mt-3  font-Play ">
+        <p className="font-Int text-base sm:text-lg mt-3 text-zinc-600">
           Real words from real people we’ve worked with.
         </p>
       </div>
 
-      <div className="grid gap-8 sm:grid-cols-2 font-Int">
+      {/* Reviews Grid */}
+      <div className="relative z-10 grid gap-8 sm:grid-cols-2 font-Int">
         {reviews.map((review, index) => (
           <article
             key={index}
-            className="p-8 rounded-lg bg-[#EAE7DC]  shadow-2xl"
+            className="p-8 rounded-2xl border border-zinc-200 
+                       bg-white/90 backdrop-blur-sm 
+                       shadow-[0_4px_20px_rgba(0,0,0,0.08)] 
+                       hover:shadow-[0_8px_28px_rgba(194,163,86,0.25)] 
+                       hover:-translate-y-1 transition-all"
             aria-label={`Client review by ${review.name}`}
           >
-            <p className="text-sm sm:text-base leading-relaxed">
+            <p className="text-base leading-relaxed text-zinc-800">
               “{review.message}”
             </p>
-            <p className="mt-4 text-sm uppercase text-right text-gray-800 italic">
+            <p className="mt-4 text-sm uppercase text-right text-[#C2A356] italic">
               — {review.name}
             </p>
           </article>
@@ -63,5 +75,3 @@ function ReviewComponent() {
     </section>
   );
 }
-
-export default ReviewComponent;
