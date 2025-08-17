@@ -52,7 +52,7 @@ export default function HomeProjectCard() {
   return (
     <div className="text-center font-Play py-16 bg-white  transition-colors duration-500">
       {/* Section Title */}
-      <h3 className="text-2xl sm:text-3xl md:text-4xl  font-bold">
+      <h3 className="text-2xl sm:text-3xl md:text-4xl  font-semibold">
         Explore Our Interior Design Projects
       </h3>
 
@@ -76,7 +76,7 @@ export default function HomeProjectCard() {
       {/* CTA Button */}
       <Link
         href="/portfolio"
-        className="inline-block px-12 py-3 mt-6 text-md font-semibold font-Int border-2 border-zinc-900  text-zinc-900hover:bg-zinc-900  hover:text-white  rounded-full transition-all duration-300"
+        className="inline-block px-12 py-3 mt-6 text-md font-semibold font-Int border-2 border-zinc-900  text-zinc-900 hover:bg-zinc-900  hover:text-white  rounded-full transition-all duration-300"
       >
         Explore More Projects
       </Link>

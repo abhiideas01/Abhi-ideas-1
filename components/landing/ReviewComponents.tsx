@@ -32,10 +32,10 @@ function ReviewComponent() {
       bg-[url(/unsplash.jpg)] bg-cover bg-center bg-blend-multiply text-[#1c1c1c]"
       aria-labelledby="client-reviews-heading"
     >
-      <div className="max-w-5xl mx-auto text-center mb-12 text-[#EAE7DC] tracking-wide ">
+      <div className="max-w-5xl mx-auto text-center mb-12 text-[#EAE7DC]  tracking-wide ">
         <h2
           id="client-reviews-heading"
-          className="text-2xl sm:text-3xl md:text-4xl font-Play font-bold"
+          className="text-2xl sm:text-3xl md:text-4xl font-Play font-semibold"
         >
           What Our Clients Say
         </h2>
@@ -48,7 +48,7 @@ function ReviewComponent() {
         {reviews.map((review, index) => (
           <article
             key={index}
-            className="p-8 rounded-lg bg-[#EAE7DC] shadow-2xl"
+            className="p-8 rounded-lg bg-[#EAE7DC]  shadow-2xl"
             aria-label={`Client review by ${review.name}`}
           >
             <p className="text-sm sm:text-base leading-relaxed">

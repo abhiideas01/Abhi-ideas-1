@@ -30,7 +30,7 @@ const Feature = () => {
     >
       {/* Section Heading */}
       <h3
-        className="text-2xl sm:text-3xl md:text-4xl font-Play font-bold text-[#1C1C1C] pb-2 tracking-wide"
+        className="text-2xl sm:text-3xl md:text-4xl font-Play font-semibold text-[#1C1C1C] pb-2 tracking-wide"
       >
         Work With The Finest Interior Designers
       </h3>
