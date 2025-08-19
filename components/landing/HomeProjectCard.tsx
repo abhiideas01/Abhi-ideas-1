@@ -50,14 +50,14 @@ function Homecard({ project }: HomecardProps) {
 // Main Section for Home Projects
 export default function HomeProjectCard() {
   return (
-    <div className="text-center font-Play py-16 bg-white  transition-colors duration-500">
+    <div className="text-center font-Play py-16 mx-4 sm:mx-6 md:mx-10  transition-colors duration-500">
       {/* Section Title */}
       <h3 className="text-2xl sm:text-3xl md:text-4xl  font-semibold">
         Explore Our Interior Design Projects
       </h3>
 
       {/* Project Grid */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 my-10 mx-2 gap-6 px-4 sm:px-6 md:px-0">
+      <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 my-10  gap-6 px-4 sm:px-6 md:px-0">
         {projects.slice(0, 5).map((project) => (
           <div key={String(project.id)}>
             {/* Mobile View - Uses Smaller Card */}

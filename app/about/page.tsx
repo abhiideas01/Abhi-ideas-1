@@ -18,7 +18,7 @@ const About = () => {
           {/* Glow effect on hover */}
           <div className="absolute -inset-1 bg-gradient-to-r from-[#C2A356] to-[#1C1C1C] rounded-md blur opacity-20 group-hover:opacity-35 transition duration-500"></div>
           <Image
-            src="/self.jpg"
+            src="/og.jpg"
             alt="Abhijit"
             width={500}
             height={500}
@@ -53,7 +53,7 @@ const About = () => {
       </section>
 
       {/* Services */}
-      <div className="pt-20 bg-white">
+      <div className="pt-20">
         <Services />
       </div>
     </main>

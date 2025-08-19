@@ -28,15 +28,9 @@ const reviews = [
 export default function ReviewComponent() {
   return (
     <section
-      className="relative py-20 px-6 sm:px-12 md:px-20 lg:px-32 
-                 bg-white overflow-hidden"
+      className="relative py-20 px-6 sm:px-12 md:px-20 lg:px-32  overflow-hidden bg-[#EAE7DC] mx-4 sm:mx-6 md:mx-10 rounded-xl shadow-xl"
       aria-labelledby="client-reviews-heading"
-    >
-      {/* Soft Glow Blobs */}
-      <div className="absolute -top-32 -left-32 w-[450px] h-[450px] rounded-full blur-[100px] 
-                      bg-[#EAE7DC]/60 shadow-[0_0_60px_30px_rgba(194,163,86,0.15)]" />
-      <div className="absolute -bottom-40 -right-32 w-[400px] h-[400px] rounded-full blur-[100px] 
-                      bg-[#EAE7DC]/80 shadow-[0_0_60px_30px_rgba(194,163,86,0.15)]" />
+    > 
 
       {/* Heading */}
       <div className="relative z-10 max-w-5xl mx-auto text-center mb-16">

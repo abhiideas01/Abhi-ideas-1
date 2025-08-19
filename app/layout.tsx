@@ -4,7 +4,9 @@ import "./globals.css";
 import { Playfair_Display, Instrument_Sans} from 'next/font/google';
 import Navbar from "@/components/ui/Navbar";
 import Footer from "@/components/ui/Footer";
+import { cn } from "@/lib/utils"; 
 
+import { GridPattern } from "@/components/magicui/grid-pattern";
 const int = Instrument_Sans({
   variable: "--font-Int",
   subsets: ['latin'] });
@@ -39,6 +41,27 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${int.variable} ${playfair.variable} ${geistMono.variable} antialiased`}
       >
+        <div className="fixed inset-0 -z-10">
+    {/* <DotPattern
+      width={25}  
+      height={25}
+      cx={2}
+      cy={2}
+      cr={1.2}
+      className={cn(
+        "opacity-80"
+      )}
+    /> */}
+    <GridPattern
+        width={30}
+        height={30}
+        x={-1}
+        y={-1}
+        className={cn(
+          "opacity-50",
+        )}
+      />
+  </div>
       
         <Navbar/>
         {children}

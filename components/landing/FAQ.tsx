@@ -49,7 +49,7 @@ function FAQ() {
   };
 
   return (
-    <section className="h-auto flex items-center justify-center px-4 py-20 bg-[#EAE7DC]">
+    <section className="h-auto flex items-center justify-center px-4 py-20 ">
       <div className="w-full max-w-xl">
         <h3 className="text-2xl sm:text-3xl md:text-4xl text-[#1c1c1c] font-semibold font-Play pb-10 text-center tracking-wide">
           Frequently Asked Questions
