@@ -5,7 +5,7 @@ import projects from "@/app/lib/projects.json";
 import Link from "next/link";
 import { FaArrowLeft, FaMapMarkerAlt, FaInfoCircle, FaTag, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import Image from "next/image";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 export default function ProjectDetail() {
   const { id } = useParams();
