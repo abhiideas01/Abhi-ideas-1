@@ -2,7 +2,7 @@
 import React from "react";
 import Image from "next/image";
 import TopSection from "@/components/ui/TopSection";
-import Services from "@/components/Services";
+import Services from "@/components/ui/Services";
 
 const About = () => {
   return (

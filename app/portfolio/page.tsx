@@ -25,7 +25,7 @@ const PortfolioPage = () => {
 
         <section className="w-full px-4 sm:px-6 md:px-10 lg:px-26 py-16 ">
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-Play italic text-center text-[#2C2C2C] mb-12 tracking-wide">
-            Upcoming & Ongoing Projects
+            Ongoing Projects
           </h2>
           <div className="space-y-6 max-w-3xl mx-auto ">
             {ongoings.map((ongoing, index) => (

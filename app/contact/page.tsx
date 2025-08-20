@@ -1,4 +1,4 @@
-import Form from "@/components/Form";
+import Form from "@/components/ui/Form";
 import TopSection from "@/components/ui/TopSection";
 import React from "react";
 
