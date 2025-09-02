@@ -28,20 +28,19 @@ const reviews = [
 export default function ReviewComponent() {
   return (
     <section
-      className="relative py-20 px-6 sm:px-12 md:px-20 lg:px-32  overflow-hidden bg-[#EAE7DC] mx-4 sm:mx-6 md:mx-10 rounded-xl shadow-xl"
+      className="relative py-20 px-6 sm:px-12 md:px-20 lg:px-32 bg-[#EAE7DC]"
       aria-labelledby="client-reviews-heading"
-    > 
-
+    >
       {/* Heading */}
-      <div className="relative z-10 max-w-5xl mx-auto text-center mb-16">
+      <div className="relative z-10 max-w-4xl mx-auto text-center mb-16">
         <h2
           id="client-reviews-heading"
-          className="text-3xl sm:text-4xl font-Play font-semibold text-zinc-900"
+          className="text-3xl sm:text-4xl font-Play font-semibold text-[#1c1c1c]"
         >
           What Our Clients Say
         </h2>
         <p className="font-Int text-base sm:text-lg mt-3 text-zinc-600">
-          Real words from real people we’ve worked with.
+          Real words from people who trusted us with their vision.
         </p>
       </div>
 
@@ -60,7 +59,7 @@ export default function ReviewComponent() {
             <p className="text-base leading-relaxed text-zinc-800">
               “{review.message}”
             </p>
-            <p className="mt-4 text-sm uppercase text-right text-[#C2A356] italic">
+            <p className="mt-5 text-sm font-semibold tracking-wide text-right text-[#C2A356]">
               — {review.name}
             </p>
           </article>

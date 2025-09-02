@@ -50,7 +50,7 @@ function Homecard({ project }: HomecardProps) {
 // Main Section for Home Projects
 export default function HomeProjectCard() {
   return (
-    <div className="text-center font-Play py-16 mx-4 sm:mx-6 md:mx-10  transition-colors duration-500">
+    <div className="text-center font-Play py-16 mx-4 sm:mx-6   transition-colors duration-500">
       {/* Section Title */}
       <h3 className="text-2xl sm:text-3xl md:text-4xl  font-semibold">
         Explore Our Interior Design Projects

@@ -16,8 +16,7 @@ const faqData: FAQItem[] = [
   },
   {
     question: "Where is Abhi Ideas based?",
-    answer:
-      "Abhi Ideas is based in Nagpur, India.",
+    answer: "Abhi Ideas is based in Nagpur, India.",
   },
   {
     question: "What is a turnkey interior solution?",
@@ -49,38 +48,49 @@ function FAQ() {
   };
 
   return (
-    <section className="h-auto flex items-center justify-center px-4 py-20 ">
-      <div className="w-full max-w-xl">
-        <h3 className="text-2xl sm:text-3xl md:text-4xl text-[#1c1c1c] font-semibold font-Play pb-10 text-center tracking-wide">
+    <section className="h-auto flex items-center justify-center px-4 py-20 bg-[#EAE7DC]">
+      <div className="w-full max-w-2xl">
+        <h3 className="text-2xl  sm:text-3xl md:text-4xl font-Play font-semibold text-[#1c1c1c] pb-12 text-center tracking-wide">
           Frequently Asked Questions
         </h3>
 
-        <dl className="space-y-1 font-Int text-justify">
+        <dl className="space-y-4">
           {faqData.map((faq, index) => (
-            <div key={index} className="border-t border-gray-400">
+            <div
+              key={index}
+              className={`rounded-2xl border border-gray-300 shadow-sm transition-all duration-300 hover:shadow-md ${
+                openIndex === index ? "bg-[#f7f5f0] shadow-md" : "bg-[#f7f5f0]"
+              }`}
+            >
               <dt>
                 <button
                   aria-expanded={openIndex === index}
                   aria-controls={`faq-${index}`}
-                  className="w-full py-5 flex items-center justify-between text-left text-base sm:text-lg font-medium focus:outline-none transition-all cursor-pointer"
+                  className="w-full py-5 px-6 flex items-center justify-between text-left text-base sm:text-lg font-medium focus:outline-none transition-all cursor-pointer"
                   onClick={() => toggleFAQ(index)}
                 >
-                  <span className="text-black">{faq.question}</span>
+                  <span
+                    className={`${
+                      openIndex === index ? "text-[#1c1c1c]" : "text-gray-700"
+                    }`}
+                  >
+                    {faq.question}
+                  </span>
                   {openIndex === index ? (
-                    <FiMinus className="text-xl text-black" />
+                    <FiMinus className="text-xl text-[#1c1c1c]" />
                   ) : (
-                    <FiPlus className="text-xl text-black" />
+                    <FiPlus className="text-xl text-gray-600" />
                   )}
                 </button>
               </dt>
               <dd
                 id={`faq-${index}`}
-                className={`transition-all duration-300 ease-in-out overflow-hidden text-gray-600 text-sm sm:text-base ${
-                  openIndex === index ? "max-h-[500px] py-2" : "max-h-0 py-0"
+                className={`px-6 overflow-hidden text-gray-600 text-sm sm:text-base transition-all duration-300 ease-in-out ${
+                  openIndex === index ? "max-h-[500px] py-4" : "max-h-0 py-0"
                 }`}
                 style={{ transitionProperty: "max-height, padding" }}
               >
-                <p className="pb-4">{faq.answer}</p>
+                <p className="leading-relaxed">{faq.answer}</p>
               </dd>
             </div>
           ))}

@@ -35,7 +35,7 @@ const features = [
 const Feature = () => {
   return (
     <section
-      className="text-center py-20 px-4 sm:px-6 md:px-10 my-6 bg-[#EAE7DC] mx-4 sm:mx-6 md:mx-10 rounded-xl shadow-xl"
+      className="text-center py-20 px-4 sm:px-6 md:px-10 my-6 bg-[#EAE7DC] "
       aria-labelledby="features-title"
     >
       {/* Section Heading */}
@@ -46,7 +46,7 @@ const Feature = () => {
       </h3>
 
       {/* Features List */}
-      <ul className="mt-12 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-8 sm:gap-10 md:gap-12 font-Int text-[#1C1C1C]">
+      <ul className="mt-12 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-8 sm:gap-10 md:gap-12 font-Int text-[#1C1C1C]">
         {features.map((feature, index) => (
           <li
             key={index}
