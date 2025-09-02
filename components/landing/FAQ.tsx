@@ -12,32 +12,32 @@ const faqData: FAQItem[] = [
   {
     question: "What services does Abhi Ideas provide?",
     answer:
-      "We offer architectural design, building construction, project management, and turnkey interior solutions—from concept to completion.",
+      "Abhi Ideas is a one-stop provider of turnkey architectural solutions, managing every stage from concept and approvals to construction, interiors, and landscaping. With a single point of contact, they ensure smooth coordination, compliance, and a stress-free process. Their focus on quality and detail consistently delivers functional, aesthetic spaces that exceed client expectations.",
   },
   {
     question: "Where is Abhi Ideas based?",
     answer:
-      "We’re located in Nagpur, India, and serve clients across the region with creative, sustainable design.",
+      "Abhi Ideas is based in Nagpur, India.",
   },
   {
     question: "What is a turnkey interior solution?",
     answer:
-      "It means we handle everything—from design and material sourcing to execution—delivering a ready-to-use space.",
+      "A turnkey interior solution is an all-in-one service where a single firm manages the entire project—from design and approvals to construction, interiors, and furniture. The client simply “turns the key” to a ready-to-use space, enjoying a hassle-free process with one point of contact, assured quality, timely delivery, and budget control.",
   },
   {
     question: "Do you design both residential and commercial spaces?",
     answer:
-      "Absolutely. Whether it’s a home, office, or retail space, we create tailored designs to match your goals.",
+      "We design both residential and commercial spaces, offering turnkey solutions from concept to final fit-out. Whether it’s a personalized home or a functional, brand-aligned office, we manage every detail—design, civil works, interiors, and furniture—for a seamless, ready-to-use space.",
   },
   {
     question: "How can I start a project with Abhi Ideas?",
     answer:
-      "Just contact us to book a consultation. We’ll understand your vision, inspect your space, and guide you through the next steps.",
+      "Starting a project with Abhi Ideas begins with a consultation to understand your vision and requirements. The team then provides 3D designs and options for approval, followed by material selection and scheduling. Once finalized, they handle the entire execution—construction, renovation, and installation—while keeping you updated until a smooth handover.",
   },
   {
     question: "What makes Abhi Ideas different?",
     answer:
-      "Our client-first mindset, refined aesthetic, and commitment to quality craftsmanship ensure timeless results.",
+      "Abhi Ideas offers a true turnkey solution—handling everything from design and approvals to construction, interiors, and landscaping. With one point of contact, clients get seamless coordination, assured quality, and a stress-free path to their envisioned space.",
   },
 ];
 
@@ -55,7 +55,7 @@ function FAQ() {
           Frequently Asked Questions
         </h3>
 
-        <dl className="space-y-1 font-Int">
+        <dl className="space-y-1 font-Int text-justify">
           {faqData.map((faq, index) => (
             <div key={index} className="border-t border-gray-400">
               <dt>

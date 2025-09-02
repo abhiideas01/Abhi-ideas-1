@@ -1,24 +1,34 @@
-import { RiSofaLine } from "react-icons/ri";
-import { HiOutlineLightBulb } from "react-icons/hi2";
-import { LuPhoneCall } from "react-icons/lu";
-import { FaCube } from "react-icons/fa";
+import { PiTimer } from "react-icons/pi";
+import { MdOutlineDesignServices } from "react-icons/md";
+import { SiTicktick } from "react-icons/si";
+import { FaUsersGear } from "react-icons/fa6";
+import { GoPlay } from "react-icons/go";
+import { PiCompassTool } from "react-icons/pi";
 
 const features = [
   {
-    icon: <RiSofaLine aria-hidden="true" />,
-    text: "Up to 45% off at 350+ furniture stores",
+    icon: <PiTimer aria-hidden="true" />,
+    text: <>Project Management <br /> &  Collaboration</> ,
   },
   {
-    icon: <HiOutlineLightBulb aria-hidden="true" />,
-    text: "Concepts from multiple top designers",
+    icon: <PiCompassTool aria-hidden="true" />,
+    text: <>Technical  & <br />Engineering Collaboration</>,
   },
   {
-    icon: <LuPhoneCall aria-hidden="true" />,
-    text: "One-on-one interior design consultation",
+    icon: <MdOutlineDesignServices aria-hidden="true" />,
+    text: "Design & Visualization",
   },
   {
-    icon: <FaCube aria-hidden="true" />,
-    text: "3D model & design layout",
+    icon: <SiTicktick aria-hidden="true" />,
+    text: <>Approval &<br />Regulatory Compliance</>,
+  },
+  {
+    icon: <FaUsersGear aria-hidden="true" />,
+    text: <>Project Material  &<br />Vendor Management</>,
+  },
+  {
+    icon: <GoPlay aria-hidden="true" />,
+    text: <>Execution  & <br />Construction Management</>,
   },
 ];
 
@@ -36,7 +46,7 @@ const Feature = () => {
       </h3>
 
       {/* Features List */}
-      <ul className="mt-12 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-8 sm:gap-10 md:gap-12 font-Int text-[#1C1C1C]">
+      <ul className="mt-12 grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-8 sm:gap-10 md:gap-12 font-Int text-[#1C1C1C]">
         {features.map((feature, index) => (
           <li
             key={index}

@@ -43,7 +43,7 @@ export default function ProjectDetail() {
           <div className="grid sm:grid-cols-2 gap-8">
             <div><strong className="flex items-center gap-2"><FaTag /> Type</strong><p>{project.type}</p></div>
             <div><strong className="flex items-center gap-2"><FaMapMarkerAlt /> Location</strong><p>{project.location}</p></div>
-            <div className="sm:col-span-2"><strong className="flex items-center gap-2"><FaInfoCircle /> Description</strong><p>{project.description}</p></div>
+            <div className="sm:col-span-2"><strong className="flex items-center gap-2"><FaInfoCircle /> Description</strong><p className="text-justify">{project.description}</p></div>
           </div>
         </div>
 

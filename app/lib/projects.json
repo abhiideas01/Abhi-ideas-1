@@ -2,10 +2,10 @@
   {
     "id": 1,
     "thumbnail": "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755581863/dr.tapas_thumbnail_acagwb.jpg",
-    "title": "Modern Living Room Design",
-    "type": "Residential - Living Room",
-    "location": "Mumbai, Maharashtra",
-    "description": "A contemporary living space featuring clean lines, neutral colors, and innovative storage solutions. This design maximizes natural light while creating a warm, inviting atmosphere for family gatherings.",
+    "title": "4 BHK Bungalow",
+    "type": "G+2 Bungalow ",
+    "location": "Manewada Road, Nagpur, Maharashtra",
+    "description": "The project has successfully ended. This extensive residential undertaking is now complete, with all turnkey work including Design, construction, and interior work. The newly built bungalow stands as a testament to the successful execution of the project, delivering a high-quality, spacious 4BHK residence in a prime location.",
     "images": [
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755584787/DSC_8421_pmhty1.jpg",
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755584792/DSC_8425_vpwzns.jpg",
@@ -21,10 +21,10 @@
   {
     "id": 2,
     "thumbnail": "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755685471/_DSC2443-Enhanced-NR_blvut0.jpg",
-    "title": "Executive Office Suite",
-    "type": "Commercial - Corporate",
-    "location": "Gurgaon, Haryana",
-    "description": "A sophisticated executive office design that balances professionalism with comfort. Features premium materials, ergonomic furniture, and smart technology integration for enhanced productivity.",
+    "title": "5 BHK Bungalow ",
+    "type": "G+3 Bungalow ",
+    "location": "Subedar Layout, Nagpur, Maharashtra",
+    "description": "The project has been successfully completed, marking the culmination of a comprehensive turnkey undertaking. Our team managed every aspect from the initial concept to final execution, including the complete design, securing all necessary authority approvals, and overseeing the entire construction process. Beyond the structure itself, this project also encompassed all landscaping and interior works, ensuring a cohesive and fully realized residence. The result is a stunning, high-quality G+3, 5BHK bungalow that stands as a testament to seamless project management and meticulous attention to detail, delivered ready for occupancy.",
     "images": [
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755685473/_DSC2634-Enhanced-NR_wk3d9b.jpg",
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755685104/_DSC2467-Enhanced-NR_myoego.jpg",
@@ -39,21 +39,21 @@
   },
   {
     "id": 3,
-    "thumbnail": "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967249/R-20_1_nzfw57.jpg",
-    "title": "Boutique Hotel Lobby",
-    "type": "Hospitality - Hotel",
-    "location": "Jaipur, Rajasthan",
-    "description": "An opulent hotel lobby design inspired by traditional Rajasthani architecture, blending heritage elements with contemporary luxury. Features handcrafted furniture, local artwork, and ambient lighting.",
+    "thumbnail": "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691880/8_xd52pi.png",
+    "title": "3 BHK Apartment ",
+    "type": "Apartment",
+    "location": "Tata Capital Heights, Nagpur, Maharasahtra",
+    "description": "The interior design and execution of apartment at Tata Capital Heights has been successfully completed. This was a comprehensive turnkey project, where our team managed the entire process from initial design concepts to final execution. We worked closely with the client to create a personalized living space that perfectly reflects their style and functional needs. The scope of work included everything from custom furniture and modular units for the kitchen and bedrooms to false ceilings, lighting design, and a cohesive color palette throughout the apartment. By handling every detail, from material selection to the final installation of fixtures and finishes, we were able to deliver a seamless and stress-free experience, culminating in a beautiful, ready-to-live-in home.",
     "images": [
-      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-4_1_rcx3yg.jpg",
-      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967460/R-5_zawcml.jpg",
-      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965383/R-12_1_ndztyf.jpg",
-      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965381/R-7_1_gtiycy.jpg",
-      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751965386/R-6_1_ov33ju.jpg",
-      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg",
-      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg",
-      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg",
-      "https://res.cloudinary.com/dhkxu4caj/image/upload/v1751967470/R-18_aafn2s.jpg"
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691880/6_yygiv7.png",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691879/2_rsm09r.png",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691881/19_usfsst.png",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691882/14_mi4ytl.png",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691883/22_yhokig.png",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691883/29_trmhau.png",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691887/18_zvperm.png",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691883/13_lakr3o.png",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691884/25_cr1lfo.png"
     ]
   }
 ]
