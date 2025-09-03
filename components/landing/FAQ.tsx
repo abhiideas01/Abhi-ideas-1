@@ -21,7 +21,7 @@ const faqData: FAQItem[] = [
   {
     question: "What is a turnkey interior solution?",
     answer:
-      "A turnkey interior solution is an all-in-one service where a single firm manages the entire project—from design and approvals to construction, interiors, and furniture. The client simply “turns the key” to a ready-to-use space, enjoying a hassle-free process with one point of contact, assured quality, timely delivery, and budget control.",
+      "A turnkey interior solution is an all-in-one service where a single firm manages the entire project from design and approvals to construction, interiors, and furniture. The client simply “turns the key” to a ready-to-use space, enjoying a hassle-free process with one point of contact, assured quality, timely delivery, and budget control.",
   },
   {
     question: "Do you design both residential and commercial spaces?",

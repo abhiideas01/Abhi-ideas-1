@@ -47,7 +47,7 @@ export default function RootLayout({
         x={-1}
         y={-1}
         className={cn(
-          "opacity-20",
+          "opacity-35",
         )}
       />
   </div>

@@ -4,7 +4,7 @@
     "thumbnail": "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755581863/dr.tapas_thumbnail_acagwb.jpg",
     "title": "4 BHK Bungalow",
     "type": "G+2 Bungalow ",
-    "location": "Manewada Road, Nagpur, Maharashtra",
+    "location": "Manewada Road, Nagpur",
     "description": "The project has successfully ended. This extensive residential undertaking is now complete, with all turnkey work including Design, construction, and interior work. The newly built bungalow stands as a testament to the successful execution of the project, delivering a high-quality, spacious 4BHK residence in a prime location.",
     "images": [
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755584787/DSC_8421_pmhty1.jpg",
@@ -23,7 +23,7 @@
     "thumbnail": "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755685471/_DSC2443-Enhanced-NR_blvut0.jpg",
     "title": "5 BHK Bungalow ",
     "type": "G+3 Bungalow ",
-    "location": "Subedar Layout, Nagpur, Maharashtra",
+    "location": "Subedar Layout, Nagpur",
     "description": "The project has been successfully completed, marking the culmination of a comprehensive turnkey undertaking. Our team managed every aspect from the initial concept to final execution, including the complete design, securing all necessary authority approvals, and overseeing the entire construction process. Beyond the structure itself, this project also encompassed all landscaping and interior works, ensuring a cohesive and fully realized residence. The result is a stunning, high-quality G+3, 5BHK bungalow that stands as a testament to seamless project management and meticulous attention to detail, delivered ready for occupancy.",
     "images": [
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755685473/_DSC2634-Enhanced-NR_wk3d9b.jpg",
@@ -42,7 +42,7 @@
     "thumbnail": "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691880/8_xd52pi.png",
     "title": "3 BHK Apartment ",
     "type": "Apartment",
-    "location": "Tata Capital Heights, Nagpur, Maharasahtra",
+    "location": "Tata Capital Heights, Nagpur",
     "description": "The interior design and execution of apartment at Tata Capital Heights has been successfully completed. This was a comprehensive turnkey project, where our team managed the entire process from initial design concepts to final execution. We worked closely with the client to create a personalized living space that perfectly reflects their style and functional needs. The scope of work included everything from custom furniture and modular units for the kitchen and bedrooms to false ceilings, lighting design, and a cohesive color palette throughout the apartment. By handling every detail, from material selection to the final installation of fixtures and finishes, we were able to deliver a seamless and stress-free experience, culminating in a beautiful, ready-to-live-in home.",
     "images": [
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691880/6_yygiv7.png",
@@ -54,6 +54,25 @@
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691887/18_zvperm.png",
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691883/13_lakr3o.png",
       "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1755691884/25_cr1lfo.png"
+    ]
+  },
+  {
+    "id": 4,
+    "thumbnail": "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899797/DSC06465_icsvdv.jpg",
+    "title": "Abhiideas Office",
+    "type": "Office Space",
+    "location": "Medical Square, Nagpur",
+    "description": "The complete interior design and execution for the large office space at Medical Square has been successfully delivered as a turnkey project. This extensive undertaking revitalized the workspace, beginning with foundational civil works to enhance functionality. A key part of the project involved the construction of a new, modern bathroom and a small, efficient pantry to better serve the staff. Additionally, the main entrance was completely renovated, transforming the office's first impression with a new, stylish door and entryway. Beyond these civil modifications, our team managed all aspects of the interior design and execution. This included a full scope of work, from custom furniture and workstations to lighting design, wall finishes, and the installation of all fixtures. By seamlessly integrating the new construction with a cohesive interior aesthetic, we have created a functional, professional, and visually appealing office environment that meets all the client's needs and provides a superior workspace. The project was completed to the highest standards, ensuring a ready-to-use and inspiring space for the entire team.",
+    "images": [
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899798/DSC06345_fcmacz.jpg",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899554/R-5_zawcml_cby1ej.jpg",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899553/R-4_1_rcx3yg_nk2svg.jpg",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899800/DSC06395_wmwoz8.jpg",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899798/DSC06377_d7jsc0.jpg",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899868/DSC06382_ir2teb.jpg",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899797/DSC06440_xhehf8.jpg",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899801/DSC06434_miegch.jpg",
+      "https://res.cloudinary.com/dvh0sa9jp/image/upload/v1756899796/DSC06435_n5mlxx.jpg"
     ]
   }
 ]

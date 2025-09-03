@@ -30,7 +30,7 @@ const ServiceArea = () => {
           Our Services
         </h2>
 
-        <div className="grid grid-cols-4 sm:grid-cols-3 md:grid-cols-4 gap-14">
+        <div className="grid grid-cols-3 md:grid-cols-4 gap-14 mx-4 md:mx-0">
           {services.map((service, index) => (
             <div
               key={index}

@@ -30,35 +30,26 @@ export default function Navbar() {
     document.body.style.overflow = "auto";
   }, []);
 
-  // useEffect(() => {
-  //   const handleScroll = () => {
-  //     setBackground(window.scrollY > 50 ? "bg-[#1C1C1C]" : "");
-  //   };
-
-  //   handleScroll(); // run once on mount
-  //   window.addEventListener("scroll", handleScroll);
-  //   return () => window.removeEventListener("scroll", handleScroll);
-  // }, []);
-
   return (
     <nav
       className={`fixed top-0 left-0 w-full z-30 uppercase font-Int text-white transition-colors duration-500 ease-in-out bg-[#1C1C1C] `}
       role="navigation"
       aria-label="Main Navigation"
     >
-      <div className=" flex items-center justify-between mx-5 md:mx-10 lg:mx-20 py-4">
+      <div className="flex items-center justify-between mx-5 md:mx-10 lg:mx-20 py-3 lg:py-4">
+
         {/* Logo */}
-        <Link href="/" aria-label="Homepage">
+        <Link href="/" aria-label="Homepage" className="flex items-center">
           <Image
             src="/newestlogo.png"
-            width={100}
-            height={100}
             alt="Abhi Ideas Logo"
-            className="w-52 lg:w-60"
+            quality={100}
+            width={240}   // natural width in px (matches w-60)
+            height={80}   // natural height in px
             priority
+            className="h-12 lg:h-16 w-auto -translate-y-2 object-contain" 
           />
         </Link>
-
         {/* Desktop Nav */}
         <ul className="hidden sm:flex space-x-10 lg:space-x-18 tracking-wider text-sm lg:text-lg">
           {navLinks.map(({ label, href }) => (

@@ -19,7 +19,8 @@ interface PortfolioCardProps {
 
 export default function PortfolioCard({ project }: PortfolioCardProps) {
   return (
-    <article
+    <Link href={`/portfolio/${project.id}`}>
+      <article
       className="max-w-md bg-[#EAE7DC] rounded-2xl overflow-hidden group cursor-pointer shadow-md hover:shadow-xl transition-all duration-500 border border-[#D8D5CB]"
       aria-labelledby={`project-title-${project.id}`}
     >
@@ -47,15 +48,15 @@ export default function PortfolioCard({ project }: PortfolioCardProps) {
           <span className="font-semibold text-[#1C1C1C]">Location:</span>{" "}
           {project.location}
         </p>
-          <Link
-            href={`/portfolio/${project.id}`}
+          <p
             className="inline-flex items-center px-4 py-2 bg-[#1C1C1C] text-white uppercase text-sm tracking-wide transition duration-300 hover:bg-[#000]"
             aria-label={`View project: ${project.title}`}
           >
             View Project
             <FiArrowRight className="ml-3 transition-transform duration-300 group-hover:translate-x-1" />
-          </Link>        
+          </p>        
       </div>
     </article>
+    </Link>
   );
 }

@@ -58,7 +58,7 @@ export default function HomeProjectCard() {
 
       {/* Project Grid */}
       <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 my-10  gap-6 px-4 sm:px-6 md:px-0">
-        {projects.slice(0, 5).map((project) => (
+        {projects.slice(0, 3).map((project) => (
           <div key={String(project.id)}>
             {/* Mobile View - Uses Smaller Card */}
             <div className="block md:hidden">
