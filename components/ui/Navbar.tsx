@@ -32,7 +32,7 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`fixed top-0 left-0 w-full z-30 uppercase font-Int text-white transition-colors duration-500 ease-in-out bg-[#1C1C1C] `}
+      className={`fixed top-0 left-0 w-full z-30 uppercase font-Play text-white transition-colors duration-500 ease-in-out bg-[#1C1C1C] `}
       role="navigation"
       aria-label="Main Navigation"
     >

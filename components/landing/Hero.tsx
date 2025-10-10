@@ -29,7 +29,7 @@ function Hero() {
         />
         {/* Overlay Content */}
         <div className="relative z-10 flex flex-col items-center justify-center h-full px-4 text-center font-Play">
-          <h1 className="text-3xl sm:text-2xl md:text-6xl leading-relaxed uppercase">
+          <h1 className="text-3xl sm:text-2xl md:text-5xl leading-relaxed uppercase">
             Elevate Your Space
           </h1>
           <p className="text-lg sm:text-xl md:text-2xl max-w-[90%] sm:max-w-[80%] md:max-w-[50%] my-4 sm:my-6">
