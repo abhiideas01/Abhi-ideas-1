@@ -44,8 +44,8 @@ export default function Navbar() {
             src="/newestlogo.png"
             alt="Abhi Ideas Logo"
             quality={100}
-            width={240}   // natural width in px (matches w-60)
-            height={80}   // natural height in px
+            width={240}   
+            height={80}   
             priority
             className="h-12 lg:h-16 w-auto -translate-y-2 object-contain" 
           />
