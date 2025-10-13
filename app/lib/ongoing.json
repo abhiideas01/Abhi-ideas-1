@@ -1,22 +1,26 @@
 [
   {
     "name": "6 Acre residential layout",
-    "description": "Abhimanyu City , Besa, Ghogali – Ongoing Development"
+    "description": "Abhimanyu City , Besa, Ghogali - Ongoing Development"
   },
   {
     "name": "G+2 4BHK Bungalow",
-    "description": "Pipla Road – Ongoing"
+    "description": "Pipla Road - Ongoing"
   },
   {
-    "name": "Office Workspace",
-    "description": "Manish Nagar - Ongoing"
+    "name": "Marriage Celebration Lawn",
+    "description": "Besa - Ongoing"
   },
   {
     "name": "Turnkey Interior work for G+1, 5BHK Bungalow",
-    "description": "Jaiprakash Nagar - Ongoing"
+    "description": "Jaiprakash Nagar - Ongoing"
   },
   {
-    "name": "4BHK G+3 Bangalow  ",
+    "name": "4BHK G+3 Bangalow",
     "description": "Wathoda - Under Approval"
+  },
+  {
+    "name": "Amul Ice-cream Studio",
+    "description" : "Omkar Nagar - Ongoing"
   }
 ]

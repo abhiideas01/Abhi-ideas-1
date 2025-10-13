@@ -8,6 +8,7 @@ import { BiLandscape } from "react-icons/bi";
 import { HiOutlineBuildingOffice2 } from "react-icons/hi2";
 import { PiBuildingApartmentFill } from "react-icons/pi";
 import { TbHomeSpark } from "react-icons/tb";
+import { TbFlame } from "react-icons/tb";
 
 const ServiceArea = () => {
   const services = [
@@ -22,6 +23,7 @@ const ServiceArea = () => {
     { icon: <PiBuildingApartmentFill size={40} />, label: "Apartments" },
     { icon: <TbHomeSpark size={40} />, label: "Redevelopment" },
     { icon: <MdOutlineRoomService size={40} />, label: "Hospitality" },
+    { icon: <TbFlame size={40} />, label: "Fire & Life Safety Design" },
   ];
   return (
     <>
